@@ -48,7 +48,7 @@ Track your food delivery status in real-time with visual progress indicators.
 
 | Layer | Technologies |
 |-------|--------------|
-| **Frontend** | JSP, HTML5, CSS3 (Glassmorphism), JavaScript (ES6+), AJAX |
+| **Frontend** | JSP, HTML5, CSS3 , JavaScript  |
 | **Backend** | Java Servlets, JSP Standard Tag Library (JSTL) |
 | **Database** | MySQL 8.0, JDBC, Connection Pooling |
 | **Build & Deploy**| Apache Maven, Apache Tomcat 9.0 |
@@ -126,10 +126,4 @@ Food_delivery/
 └── screenshots/            # Project Showcase Images
 ```
 
----
 
-## 📄 License
-This project is open-source and available under the [MIT License](LICENSE).
-
----
-*Built with ❤️ by [Your Name]*
